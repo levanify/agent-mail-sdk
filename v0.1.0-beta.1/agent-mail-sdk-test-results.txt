@@ -1,0 +1,51 @@
+
+> agent-mail-sdk@0.1.0-beta.1 check
+> tsc --noEmit && npm run build && npm test
+
+
+> agent-mail-sdk@0.1.0-beta.1 build
+> node build.mjs && tsc -p tsconfig.sdk.json
+
+
+> agent-mail-sdk@0.1.0-beta.1 test
+> node --test tests/*.test.ts
+
+✔ desktop reply, attachments, autosave, reopen, review, send and search Sent (5505.18249ms)
+✔ mobile switches accounts, composes with Cc and Bcc and discards safely (3075.227894ms)
+✔ keyboard triage, labels, bulk updates and filtered searching (4011.24484ms)
+✔ SDK through HTTP uses cookie isolation, origin checks and redacts account internals (50.577066ms)
+✔ private mode requires sign-in and never seeds demo data (27.577048ms)
+✔ native reply-all respects Reply-To, deduplicates, drops own addresses and keeps Bcc private (2581.411231ms)
+✔ browser rendering blocks external images, forms, CSS and scripts while displaying a safe inline attachment (2556.38573ms)
+✔ private OAuth callback binds only the signed-in session and starts a real adapter sync with a simulated Gmail API (48.177272ms)
+✔ database reopens, seals sensitive data and fails closed with wrong key (60.393617ms)
+✔ mail and cursors cannot cross accounts or users (80.908229ms)
+✔ thread, star, read, archive, trash, restore and bulk partial results preserve account and labels (69.316256ms)
+✔ draft conflict, idempotent concurrent submission, and access revocation (46.39882ms)
+✔ draft input rejects mailbox switch, header injection, invalid attachment and empty send (32.79864ms)
+✔ HTML allowlist removes external requests, scripts, forms, styles and active URLs (14.667375ms)
+✔ MIME round-trip preserves hidden recipients, Unicode, reply references and duplicate file names (129.074641ms)
+✔ undo skips an item that moved in another client (15.488143ms)
+✔ account operation queue keeps edits serialized and other accounts responsive (11.301497ms)
+✔ gmail OAuth binds state, provider, browser, PKCE, recipient identity and rejects replay (94.692213ms)
+✔ outlook OAuth binds state, provider, browser, PKCE, recipient identity and rejects replay (13.939285ms)
+✔ rotated refresh grant saved, origin checks, authorization failures and quota backoff (22.868045ms)
+✔ Gmail history page replay, removal, aliases, expired checkpoint and rebuild (53.776878ms)
+✔ Gmail creates native threaded drafts, updates contained message IDs and sends only once (163.888943ms)
+✔ Gmail archive is label removal and retains independent tags (4.184497ms)
+✔ Graph createReplyAll prepares a provider draft, preserves recipients and surfaces conflict on patch (34.990863ms)
+✔ Graph accepted never repeats an ambiguous send and reconciles independently (9.178228ms)
+✔ Graph timeout never repeats an ambiguous send and reconciles independently (10.156733ms)
+✔ Graph rejected never repeats an ambiguous send and reconciles independently (8.298949ms)
+✔ Graph delta resumes paging, handles moves in either order and recovers expired folders (12.829614ms)
+✔ Graph upload uses bounded ranges with no access token forwarded to upload URLs (53.184025ms)
+✔ search-provider queries remote body text with account-specific syntax (9.301252ms)
+✔ push leases renew, use per-subscription state, and stop on disconnect (5.841828ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19998.944351
